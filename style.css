@@ -1,0 +1,242 @@
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 80rem;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    height: 100%;
+    position: relative;
+}
+
+.header__section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+.header__item__box{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.header__item{
+    text-decoration: none;
+    color: #1c1c1c;
+    letter-spacing: 0.5px;
+    transition: all 100ms ease-in 30ms;
+}
+
+.header__item:hover{
+    color: #000;
+    font-weight: bold;
+}
+
+.header__item__logo{
+    font-size: 20px;
+    padding-right: 86px;
+    color: #000;
+    font-weight: bolder;
+    transition: all 100ms ease-in;
+}
+
+.header__item__logo:hover{
+    cursor: pointer;
+}
+
+.contact__btn{
+    width: 120px;
+    height: 38px;
+    background-color: #0050C8;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    letter-spacing: .5px;
+    transition: all 100ms ease-in;
+}
+
+.contact__btn:hover{
+    border: 1px solid #0050C8;
+    background-color: #fff;
+    color: #0050C8;
+    font-weight: bold;
+}
+
+.header__icon{
+    font-size: 1.8rem;
+    display: none;
+    cursor: pointer;
+    padding: 2rem;
+}
+
+.title__site{
+    width: 450px;
+    height: 110px;
+    color: #081D43;
+    padding-top: 120px;
+    font-size: 20px;
+    font-weight: lighter;
+    line-height: 1.3;
+}
+
+.description__title{
+    width: 470px;
+    padding-top: 150px;
+    color: #5a6375;
+    line-height: 1.7;
+    font-weight: lighter;
+    font-size: 18px;
+}
+
+.description__btns__box{
+    display: flex;
+    align-items: center;
+    padding-top: 15px;
+    gap: 12px;
+}
+
+.description__btns1,
+.description__btns2{
+    width: 150px;
+    height: 42px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    color: #fff;
+    background-color: #87BC25;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: .5px;
+    transition: all 100ms ease-in;
+}
+
+.description__btns2{
+    background-color: #2F5BEA;
+}
+
+.description__btns1:hover{
+    border: 1px solid #87BC25;
+    background-color: #fff;
+    color: #87BC25;
+    font-weight: bold;
+}
+
+.description__btns2:hover{
+    border: 1px solid #0050C8;
+    background-color: #fff;
+    color: #0050C8;
+    font-weight: bold;
+}
+
+.how__it__work__section{
+    margin-top: 200px;
+}
+
+.how__it__work{
+    text-align: center;
+    font-size: 15px;
+    color: #6C7890;
+    letter-spacing: .5px;
+}
+
+.how__it__work__title{
+    text-align: center;
+    color: #081D43;
+    font-weight: 600;
+    margin-top: 200px;
+}
+
+.how__it__work__description__box{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+}
+
+.description__box{
+    width: 270px;
+}
+
+.how__it__work__decription__title{
+    color: #051127;
+    font-size: 18px;
+    text-align: center;
+    font-weight: lighter;
+}
+
+.how__it__work__description__text{
+    text-align: center;
+    color: #576174;
+    line-height: 1.7;
+    font-weight: 400;
+    letter-spacing: .5px;
+}
+
+.how__it__work__img__box{
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.blue__main__box{
+    width: 100%;
+    background-color: #2F5BEA;
+    height: 677px;
+    margin-top: 110px;
+}
+
+.blue__box__header{
+    padding-top: 42px;
+}
+
+.blue__box__title{
+    color: #fff;
+    letter-spacing: .5px;
+    text-align: center;
+}
+
+.blue__box__description{
+    color: #fff;
+    letter-spacing: .5px;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.blue__main__box2{
+    width: 100%;
+    background-color: #2F5BEA;
+    height: 277px;
+    margin-top: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 185px;
+}
+
+.blue__box__text{
+    color: #fff;
+    font-size: 25px;
+    letter-spacing: .5px;
+    font-weight: 400;
+    word-spacing : .5px;
+}
